@@ -1,0 +1,26 @@
+{
+  "name": "local-wa-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp lokal (Baileys) untuk Termux/Linux/Windows",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scripts/botctl.mjs start",
+    "stop": "node scripts/botctl.mjs stop",
+    "restart": "node scripts/botctl.mjs restart",
+    "status": "node scripts/botctl.mjs status",
+    "logs": "node scripts/botctl.mjs logs",
+    "dev": "node index.js",
+    "doctor": "node scripts/doctor.mjs",
+    "update": "node scripts/update.mjs"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.4",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "wa-sticker-formatter": "^5.0.0",
+    "pm2": "^6.0.14"
+  },
+  "private": true
+}

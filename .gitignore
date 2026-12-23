@@ -1,0 +1,48 @@
+# Secret / config lokal
+.env
+.env.*
+!.env.example
+
+# Sesi WhatsApp (JANGAN di-commit)
+auth_info_baileys/
+*.session.json
+
+# Data/chat/log/runtime
+data/history/
+*.jsonl
+bot.log
+*.log
+last_qr.txt
+tmp/
+temp/
+*.tmp
+
+# Media/download sementara
+*.m4a
+*.mp3
+*.opus
+*.ogg
+*.mp4
+*.webp
+*.jpg
+*.jpeg
+*.png
+
+# Node
+node_modules/
+
+# Backup / file lokal
+*.bak
+*.bak_*
+*.backup
+backup/
+run_test.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime data
+data/
